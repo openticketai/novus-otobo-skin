@@ -1,81 +1,49 @@
----
-name: OTOBO and Znuny skins
-id: otobo-znuny-skin
-internal_docs_path: /en/docs/internal/otobo-znuny-skin/
-created_at: "2026-10-29"
-updated_at: "2026-10-30"
-description: Local OTOBO 11.1 lab for customer skins. One screen, one element, one CSS rule, checked with screenshots.
-tags:
-  - otobo
-  - znuny
-  - skin
-project_name: OTOBO and Znuny skins
-related_linear_issues:
-  - OPE-1406
-title: OTOBO and Znuny skins
----
+# Modern UI for OTOBO
 
-# OTOBO and Znuny skins
+Four agent skins for **OTOBO 11.1**. The layout stays the same. Header, links, and buttons take one accent. Each agent picks a color in personal preferences.
 
-Skins for OTOBO and Znuny live here. The first stack is **OTOBO 11.1.1**.
-Znuny uses the same screen tactic once this lab is the way we work.
-The rules are in [`docs/tactic.md`](docs/tactic.md). Tracked as [OPE-1406](https://linear.app/openticketai/issue/OPE-1406).
+| Skin | Accent |
+| --- | --- |
+| Modern UI Blue | `#24548a` |
+| Modern UI Green | `#2a6249` |
+| Modern UI Gray | `#4e5666` |
+| Modern UI Red | `#8a3d3d` |
 
-## Start OTOBO 11.1.1
+Znuny is not covered yet.
 
-From this directory:
+## Install
+
+**On your OTOBO.** [Softoft installs Modern UI](https://softoft.de/services/agent-skin) on OTOBO 11.1 (staging, then production). English page: [Modern UI for OTOBO](https://softoft.de/en/services/agent-skin). Prerequisite: OTOBO 11.1 and access to that instance.
+
+**Switch color after install.** In the agent interface open the user menu, then **Personal preferences**, then **Skin**. Choose Modern UI Blue, Modern UI Green, Modern UI Gray, or Modern UI Red.
+
+**Local lab.** From this repository:
 
 ```powershell
 Copy-Item env.example .env
 .\scripts\install.ps1
 ```
 
-That starts MariaDB and Elasticsearch, copies OTOBO into the volume, runs
-`bin/docker/quick_setup.pl`, selects skin `lab`, and starts the daemon.
-A second run leaves an existing installation in place.
+Open http://127.0.0.1:8111/otobo/index.pl and sign in as `root@localhost` / `root`. The script starts MariaDB and Elasticsearch, installs OTOBO 11.1.1, and selects the lab skin. A second run leaves an existing installation in place. `.\scripts\register-skin.ps1` selects skin `lab` again after the install.
 
-Open http://127.0.0.1:8111/otobo/index.pl
+## Screenshots
 
-|          |                  |
-| -------- | ---------------- |
-| Agent    | `root@localhost` |
-| Password | `root`           |
+Modern UI Blue — dashboard and ticket:
 
-`.\scripts\register-skin.ps1` alone is enough after the install. It selects
-skin `lab` and turns off the CSS bundle, so a browser refresh shows an edit
-under `skins/otobo/lab/Agent/lab/css/`.
+![Modern UI Blue dashboard](docs/images/softoft-indigo-dashboard.png)
 
-`lab` keeps the OTOBO navy tokens. Four accent options reuse that layout
-and replace only `Core.Default.css`:
+![Modern UI Blue ticket](docs/images/softoft-indigo-ticket-zoom.png)
 
-| Preference name | Accent |
-| --------------- | ------ |
-| Modern UI Blue | `#24548a` |
-| Modern UI Green | `#2a6249` |
-| Modern UI Gray | `#4e5666` |
-| Modern UI Red | `#8a3d3d` |
+Modern UI Green — statistics:
 
-An agent picks one under personal preferences. The files are
-`skins/accents/*.css`, mounted over the shared screen CSS. The next skin is
-another directory beside `lab`, plus its own `Loader::Agent::Skin` block in
-`otobo/SkinLab.xml`.
+![Modern UI Green statistics](docs/images/softoft-teal-statistics.png)
 
-Queue view, status view, and escalation view share
-`skins/otobo/lab/Agent/lab/css/Core.Agent.TicketOverview.css`. The same file
-also loads on the locked, responsible, watch, and service lists.
+Modern UI Gray — administration:
 
-## Check a screen
+![Modern UI Gray administration](docs/images/softoft-amber-admin.png)
 
-```powershell
-cd tests\e2e
-npm install
-npx playwright install chromium
-$env:OTOBO_AGENT_USER = "root@localhost"
-$env:OTOBO_AGENT_PASSWORD = "root"
-npm test
-```
+Modern UI Red — queue:
 
-`agent-entry` runs as soon as the web container is up. `agent-dashboard`
-logs in and writes `screenshots/agent-dashboard.png` plus
-`screenshots/agent-dashboard.styles.json`. `agent-ticket-zoom` also opens
-Priority and checks the dialog (`screenshots/agent-ticket-priority.png`).
+![Modern UI Red queue](docs/images/softoft-crimson-ticket-queue.png)
+
+More screens are on the [service page](https://softoft.de/services/agent-skin).
