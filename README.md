@@ -2,6 +2,8 @@
 
 Four agent skins for **OTOBO 11.1**. The layout stays the same. Header, links, and buttons take one accent. Each agent picks a color in personal preferences.
 
+Licensed under the [GNU General Public License v3.0](LICENSE).
+
 | Skin | Accent |
 | --- | --- |
 | Modern UI Blue | `#24548a` |
