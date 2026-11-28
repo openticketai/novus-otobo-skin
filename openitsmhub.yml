@@ -1,0 +1,45 @@
+title: Novus Skin for OTOBO by OpenTicketAI
+summary:
+  en: Free OTOBO 11.1 agent skin in four colors. The layout stays. Header, links, and buttons take one accent.
+  de: Kostenloser Skin für die OTOBO-11.1-Agentenoberfläche in vier Farben. Das Layout bleibt. Kopfzeile, Links und Schaltflächen übernehmen eine Akzentfarbe.
+summary_en: Free OTOBO 11.1 agent skin in four colors. The layout stays. Header, links, and buttons take one accent.
+full_description:
+  en: |
+    Novus is a free skin for the OTOBO 11.1 agent interface. Each agent picks Novus Blue, Novus Green, Novus Gray, or Novus Red in personal preferences. Cards, spacing, and the ticket workflow stay the same.
+
+    Install the package Novus from the Package Manager. The same package styles the customer portal. On screens wider than 768 pixels the sidebar stays expanded, with labels, and Preferences and Logout are separate rows.
+  de: |
+    Novus ist ein kostenloser Skin für die Agentenoberfläche von OTOBO 11.1. Jeder Agent wählt in den persönlichen Einstellungen Novus Blau, Novus Grün, Novus Grau oder Novus Rot. Karten, Abstände und der Ticketablauf bleiben.
+
+    Die Installation läuft über die Paketverwaltung mit dem Paket Novus. Dasselbe Paket gestaltet das Kundenportal. Ab einer Breite von 768 Pixeln bleibt die Seitenleiste aufgeklappt, mit Beschriftung, und Einstellungen und Abmelden stehen in eigenen Zeilen.
+full_description_en: |
+  Novus is a free skin for the OTOBO 11.1 agent interface. Each agent picks Novus Blue, Novus Green, Novus Gray, or Novus Red in personal preferences. Cards, spacing, and the ticket workflow stay the same.
+
+  Install the package Novus from the Package Manager. The same package styles the customer portal. On screens wider than 768 pixels the sidebar stays expanded, with labels, and Preferences and Logout are separate rows.
+overview_content:
+  en: |
+    Novus keeps the OTOBO 11.1 agent layout and changes the accent. Watch the walkthrough, then install the package from the Package Manager and pick a color under Personal preferences, then Skin.
+  de: |
+    Novus behält das Layout der OTOBO-11.1-Agentenoberfläche und setzt die Akzentfarbe. Das Video zeigt den Skin. Danach das Paket in der Paketverwaltung installieren und unter Persönliche Einstellungen, dann Skin, eine Farbe wählen.
+categories:
+  - design-and-visual
+homepage: https://softoft.de/services/agent-skin
+license: GPL-3.0
+is_free: true
+youtube_demo_url: https://www.youtube.com/watch?v=OKqTy0SKFSM
+screenshots:
+  - url: https://raw.githubusercontent.com/openticketai/softoft-modern-ui/main/docs/images/softoft-indigo-dashboard.png
+    alt_text: OTOBO agent dashboard in Novus Blue
+    is_primary: true
+  - url: https://raw.githubusercontent.com/openticketai/softoft-modern-ui/main/docs/images/softoft-indigo-ticket-zoom.png
+    alt_text: OTOBO ticket in Novus Blue
+    is_primary: false
+  - url: https://raw.githubusercontent.com/openticketai/softoft-modern-ui/main/docs/images/softoft-teal-statistics.png
+    alt_text: OTOBO statistics in Novus Green
+    is_primary: false
+  - url: https://raw.githubusercontent.com/openticketai/softoft-modern-ui/main/docs/images/softoft-amber-admin.png
+    alt_text: OTOBO administration in Novus Gray
+    is_primary: false
+  - url: https://raw.githubusercontent.com/openticketai/softoft-modern-ui/main/docs/images/softoft-crimson-ticket-queue.png
+    alt_text: OTOBO queue in Novus Red
+    is_primary: false
