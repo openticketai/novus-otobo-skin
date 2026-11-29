@@ -28,18 +28,18 @@ license: GPL-3.0
 is_free: true
 youtube_demo_url: https://www.youtube.com/watch?v=OKqTy0SKFSM
 screenshots:
-  - url: https://raw.githubusercontent.com/openticketai/softoft-modern-ui/main/docs/images/softoft-indigo-dashboard.png
+  - url: https://raw.githubusercontent.com/openticketai/novus-otobo-skin/main/docs/images/softoft-indigo-dashboard.png
     alt_text: OTOBO agent dashboard in Novus Blue
     is_primary: true
-  - url: https://raw.githubusercontent.com/openticketai/softoft-modern-ui/main/docs/images/softoft-indigo-ticket-zoom.png
+  - url: https://raw.githubusercontent.com/openticketai/novus-otobo-skin/main/docs/images/softoft-indigo-ticket-zoom.png
     alt_text: OTOBO ticket in Novus Blue
     is_primary: false
-  - url: https://raw.githubusercontent.com/openticketai/softoft-modern-ui/main/docs/images/softoft-teal-statistics.png
+  - url: https://raw.githubusercontent.com/openticketai/novus-otobo-skin/main/docs/images/softoft-teal-statistics.png
     alt_text: OTOBO statistics in Novus Green
     is_primary: false
-  - url: https://raw.githubusercontent.com/openticketai/softoft-modern-ui/main/docs/images/softoft-amber-admin.png
+  - url: https://raw.githubusercontent.com/openticketai/novus-otobo-skin/main/docs/images/softoft-amber-admin.png
     alt_text: OTOBO administration in Novus Gray
     is_primary: false
-  - url: https://raw.githubusercontent.com/openticketai/softoft-modern-ui/main/docs/images/softoft-crimson-ticket-queue.png
+  - url: https://raw.githubusercontent.com/openticketai/novus-otobo-skin/main/docs/images/softoft-crimson-ticket-queue.png
     alt_text: OTOBO queue in Novus Red
     is_primary: false
